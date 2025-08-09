@@ -7,13 +7,12 @@ function sortMaker(arres) {
     }else if(arres[0] == arres[1]){
         return "Equal";
     }else if(arres[0] < arres[1]){
-         arres.sort(function ( a, b){
-            return b -a; })
+         arres.sort(function ( a, b){return b -a; })
      return arres;
     }else{
         return arres;
     }
    }
 
-console.log( sortMaker([4,4]));
+console.log( sortMaker([2,4]));
 
