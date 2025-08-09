@@ -1,20 +1,25 @@
 
+// Functions  Group Forching Meathoad 
+function findAddress(obj) {
+    let str = '';
+    if(obj.house){
+        str= obj.house;
+    }else{
+        str='___';
+    }
 
-function canPay(changeArray, totalDue) {
-  let sum = 0 ;
-  for(let count of changeArray){
-    sum = sum + count;
-  }
-   if(changeArray.length === 0){
-      return 'No Element on Array';
-   }else if(sum >= totalDue){
-        return true;
-     }else{
-        return false;
-     }
+    let find = '';
+    if(obj.society){
+        find = obj.society;
+    }else{
+        find = '___';
+    }
+   return obj.street+','+str+','+find;
+
 }
 
-
-console.log(canPay([2,2,5], 10));
-
-/*  */
+console.log(findAddress({
+    street: 10,
+    // house: '15A',
+    // society:'Earth Perfec'
+}));
